@@ -38,4 +38,4 @@ Link complementar: https://www.youtube.com/playlist?list=PLGxZ4Rq3BOBq0KXHsp5J3P
 
 **Lista de exercícios respondida.**
 
-# Semana 0s:
+# Semana 02:
