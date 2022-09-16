@@ -1,3 +1,6 @@
+![](https://uploaddeimagens.com.br/imagens/tWmzh8w)
+## Módulo 01
+
 # Semana 01:
 
 Conhecimento adquiridos:
@@ -39,3 +42,6 @@ Link complementar: https://www.youtube.com/playlist?list=PLGxZ4Rq3BOBq0KXHsp5J3P
 **Lista de exercícios respondida.**
 
 # Semana 02:
+# Semana 03:
+# Semana 04:
+# Semana 05:
