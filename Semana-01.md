@@ -2,10 +2,9 @@
 
 Conhecimento adquiridos:
 
-Kaban Board e Trello
-- 
+**Kaban Board e Trello**
 
-Comandos Git:
+**Comandos Git:**
 - Git Init
 - Git Config --list
 - Git Status
@@ -22,11 +21,11 @@ Comandos Git:
 - Git merge
 - Etc
 
-GitHub
+**GitHub**
 - Criação de repositório
 - Atualização através de Git
 
-Java
+**Java**
 - Variaves : byte, short, int, long, float, double, char, boolean, string
 - Operadores: Aritméticos, Relacionais, Lógicos, Atribuição
 - OO - Orientação a Objeto
@@ -37,4 +36,4 @@ Java
 
 Link complementar: https://www.youtube.com/playlist?list=PLGxZ4Rq3BOBq0KXHsp5J3PxyFaBIXVs3r
 
-Lista de exercícios respondida.
+**Lista de exercícios respondida.**
