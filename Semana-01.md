@@ -1,6 +1,6 @@
 # Semana 01:
 
-# Conhecimento adquiridos:
+Conhecimento adquiridos:
 
 Kaban Board e Trello
 - 
