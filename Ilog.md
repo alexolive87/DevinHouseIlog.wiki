@@ -1,4 +1,3 @@
-![Logo](https://uploaddeimagens.com.br/imagens/tWmzh8w)
 ## Módulo 01
 
 ### Semana 01:
